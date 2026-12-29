@@ -1,0 +1,29 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		A1 = {isa = PBXProject; buildConfigurationList = L1; compatibilityVersion = "Xcode 16.0"; mainGroup = G0; productRefGroup = G1; targets = (T1); };
+		G0 = {isa = PBXGroup; children = (S1, G1); sourceTree = "<group>"; };
+		G1 = {isa = PBXGroup; children = (P1); name = Products; sourceTree = "<group>"; };
+		S1 = {isa = PBXFileSystemSynchronizedRootGroup; path = WatchDMs; sourceTree = "<group>"; };
+		P1 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = WatchDMs.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		T1 = {isa = PBXNativeTarget; name = WatchDMs; productName = WatchDMs; productType = "com.apple.product-type.application"; productReference = P1; buildConfigurationList = L2; buildPhases = (F1, F2, F3); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (S1); };
+		F1 = {isa = PBXSourcesBuildPhase; files = (); };
+		F2 = {isa = PBXFrameworksBuildPhase; files = (); };
+		F3 = {isa = PBXResourcesBuildPhase; files = (); };
+		L1 = {isa = XCConfigurationList; buildConfigurations = (C1); defaultConfigurationName = Release; };
+		L2 = {isa = XCConfigurationList; buildConfigurations = (C2); defaultConfigurationName = Release; };
+		C1 = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+			 SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-O";
+		}; };
+		C2 = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+			PRODUCT_NAME = WatchDMs; PRODUCT_BUNDLE_IDENTIFIER = local.dms.watch; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1;
+			SDKROOT = watchos; WATCHOS_DEPLOYMENT_TARGET = 10.0; TARGETED_DEVICE_FAMILY = 4;
+			GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = DMs; INFOPLIST_KEY_WKApplication = YES; INFOPLIST_KEY_WKWatchOnly = YES;
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic;
+		}; };
+	};
+	rootObject = A1;
+}
